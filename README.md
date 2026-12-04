@@ -75,6 +75,13 @@ const ISSUE = 'vol3';
    `https://slifetaitung.github.io/zoom-in-taitung/`
 
 6. 用瀏覽器打開這個網址，確認翻頁書會動
+7. **改用公司網址**（2026-12-04 已完成，目前網址：`https://ebook.slife-taitung.com/`）
+   - Squarespace 的 DNS 設定（`slife-taitung.com`）加一筆 CNAME：`ebook` → `slifetaitung.github.io`
+   - 回到 **Settings → Pages → Custom domain** 填 `ebook.slife-taitung.com` → Save，
+     打勾後勾選 **Enforce HTTPS**
+   - GitHub 會自動在 `docs/` 新增 `CNAME` 檔。**這個檔不能刪**，刪了網址就失效；
+     本機改檔推送前要先 `git pull`
+   - 舊網址 `slifetaitung.github.io/zoom-in-taitung/` 會自動轉到新網址，已印出的 QR code 仍可用
 
 > 圖片檔加起來約 120 MB，在 GitHub 的免費額度內，不用擔心。
 
@@ -88,7 +95,7 @@ Google Sites 在公司另一個帳號底下，需要編輯權才能操作。
 2. 貼上這段，把網址換成上一步拿到的：
 
 ```html
-<iframe src="https://slifetaitung.github.io/zoom-in-taitung/"
+<iframe src="https://ebook.slife-taitung.com/"
         style="width:100%; height:760px; border:0;"
         allow="fullscreen"
         title="Zoom in Taitung 線上翻頁書"></iframe>
